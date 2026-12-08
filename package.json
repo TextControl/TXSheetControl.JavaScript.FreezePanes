@@ -1,0 +1,8 @@
+{
+  "name": "tx-sheet-control-freeze-panes",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs"
+  }
+}

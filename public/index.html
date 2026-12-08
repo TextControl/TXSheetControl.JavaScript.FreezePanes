@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>How to Freeze Rows and Columns in a JavaScript Spreadsheet</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="sample.css" />
+  </head>
+  <body>
+    <main>
+      <header>
+        <div>
+          <p class="eyebrow">JAVASCRIPT · TX SHEET CONTROL</p>
+          <h1>Keep report headings in view</h1>
+          <p>
+            Freeze rows and identifier columns, then scroll through 80 orders.
+          </p>
+        </div>
+        <span class="badge">JavaScript</span>
+      </header>
+      <section class="actions">
+        <button id="headers">Freeze header and identifiers</button
+        ><button id="selected">Freeze at selected cell</button
+        ><button id="choose">Select C4</button
+        ><button id="unfreeze">Unfreeze panes</button
+        ><button id="export">Download XLSX</button>
+      </section>
+      <p id="status" class="status" role="status">Starting editor…</p>
+      <div id="sheet"></div>
+    </main>
+    <script src="/sheet/tx-sheet-control.min.js"></script>
+    <script type="module" src="app.js"></script>
+  </body>
+</html>
